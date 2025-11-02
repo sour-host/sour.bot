@@ -1,0 +1,14 @@
+{
+  "invoices": [
+    {
+      "invoice_id": "1",
+      "user_id": "1432085622511894679",
+      "amount": 10,
+      "currency": "USD",
+      "description": "10 Hosting Plan",
+      "status": "unpaid",
+      "due_date": "2025-12-02",
+      "created_at": "2025-11-02"
+    }
+  ]
+}
